@@ -35,9 +35,9 @@ xcodebuild -project MultiChat.xcodeproj -scheme MultiChat \
 
 Исходники находятся в `MultiChat/`. Тесты, `docs/` и проект Xcode находятся рядом с ним в корне репозитория. Swift Package Manager используется средствами Xcode; отдельный `Package.swift` для приложения не нужен.
 
-- [Требования](docs/REQUIREMENTS.md)
-- [Архитектура и внедрение зависимостей](docs/ARCHITECTURE.md)
-- [План реализации](docs/IMPLEMENTATION_PLAN.md)
-- [Критерии приёмки](docs/ACCEPTANCE_CRITERIA.md)
-- [Риски WebKit, iOS 16 и WhatsApp](docs/TECHNICAL_RISKS.md)
+- [Требования](docs/tasks/whatsapp-multiaccount/prd.md)
+- [Архитектура и внедрение зависимостей](docs/tasks/whatsapp-multiaccount/plan.md#архитектура)
+- [План реализации](docs/tasks/whatsapp-multiaccount/plan.md)
+- [Критерии приёмки](docs/tasks/whatsapp-multiaccount/prd.md#критерии-готовности)
+- [Ограничения WebKit и интеграции с WhatsApp](docs/tasks/whatsapp-multiaccount/research.md)
 - [Правила для агентов](AGENTS.md)
