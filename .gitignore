@@ -1,6 +1,7 @@
 .DS_Store
 /.aigenerator/
 /.agents/
+/.idea/
 /build/
 DerivedData/
 xcuserdata/
