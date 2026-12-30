@@ -2,10 +2,18 @@ import SwiftUI
 
 struct AppRouter: View {
     let configuration: AppConfiguration
+    @State private var isConnecting = false
 
     var body: some View {
-        Text(configuration.displayName)
-            .font(.largeTitle.bold())
-            .accessibilityAddTraits(.isHeader)
+        NavigationStack {
+            AccountsView {
+                isConnecting = true
+            }
+            .navigationTitle(configuration.displayName)
+            .navigationBarTitleDisplayMode(.inline)
+            .navigationDestination(isPresented: $isConnecting) {
+                AccountConnectionView()
+            }
+        }
     }
 }
