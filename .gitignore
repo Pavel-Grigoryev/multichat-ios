@@ -1,0 +1,8 @@
+.DS_Store
+/.aigenerator/
+/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcresult/
+.build/
