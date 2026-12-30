@@ -4,16 +4,18 @@ struct AccountConnectionView: View {
     var body: some View {
         ContentUnavailableView {
             Label {
-                Text("Откройте WhatsApp на телефоне")
+                Text("connection.title")
             } icon: {
                 Image(systemName: "iphone")
                     .foregroundStyle(.teal)
             }
+            .accessibilityIdentifier("connection.title")
         } description: {
-            Text("В настройках WhatsApp выберите «Связанные устройства», затем «Привязка устройства».")
+            Text("connection.instructions")
+                .accessibilityIdentifier("connection.instructions")
                 .frame(maxWidth: 340)
         }
-        .navigationTitle("Подключение аккаунта")
+        .navigationTitle("connection.navigationTitle")
         .navigationBarTitleDisplayMode(.inline)
     }
 }
