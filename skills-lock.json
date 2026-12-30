@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "swift-concurrency-pro": {
+      "commit": "bee3f69ba17142da148d3c5406f148ed62592b69",
+      "computedHash": "7114b0d918f5fe384bb357c9887790a167670fe5fbd3b0d837ca75a4ef9ae9bd",
+      "skillPath": "swift-concurrency-pro/SKILL.md",
+      "source": "twostraws/Swift-Concurrency-Agent-Skill",
+      "sourceType": "github"
+    },
+    "swiftui-expert-skill": {
+      "commit": "5d05fea14f6a570b347ff20326a874ed8e4e5c0b",
+      "computedHash": "fc63735fb1760ae4cff511bb19d5605e53c02aee0a25bd281d9ad2595087bbc4",
+      "skillPath": "skills/swiftui-expert-skill/SKILL.md",
+      "source": "AvdLee/SwiftUI-Agent-Skill",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+      "computedHash": "c0ef2d65d90faebbd6e7a6b2a3a0345f88c514d0e457f055dcafe3b90755c89c",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
